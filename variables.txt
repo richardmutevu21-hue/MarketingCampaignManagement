@@ -1,0 +1,158 @@
+﻿PROJECT: MARKETING CAMPAIGN MANAGEMENT SYSTEM
+PHASE ONE: VARIABLE DECLARATION AND DOCUMENTATION
+
+==================================================
+1. LOGIN AND USER ACCOUNT VARIABLES
+==================================================
+
+username — String
+Reason: A username can contain letters, numbers, and special characters. It is stored as text.
+
+password — String
+Reason: A password may contain letters, numbers, and symbols. It must be stored as text, not as a number.
+
+emailAddress — String
+Reason: Email addresses contain text, symbols, and characters such as @ and dots.
+
+phoneNumber — String
+Reason: A phone number is not used for mathematical calculations. It may contain a leading zero, a country code (+254), or spaces. Integer or Long could remove leading zeros or fail to represent formatting.
+
+userId — Integer
+Reason: A user ID is a whole-number identifier used to distinguish one user from another.
+
+isLoggedIn — Boolean
+Reason: This variable stores only two possible states: True (logged in) or False (not logged in).
+
+
+
+
+==================================================
+2. CAMPAIGN MANAGEMENT VARIABLES
+==================================================
+
+campaignId — Integer
+Reason: A campaign ID is a whole-number identifier used to uniquely distinguish one campaign from another.
+
+campaignName — String
+Reason: Campaign names contain text, so String is suitable for storing names.
+
+campaignChannel — String
+Reason: Stores the marketing platform or channel name, such as Facebook, Instagram, Email, or Television.
+
+campaignStatus — String
+Reason: Stores descriptive text representing the campaign status, such as Planned, Active, Paused, or Completed.
+
+campaignStartDate — Date
+Reason: Stores the date when the campaign is scheduled to begin. Date allows us to work with dates without treating them as ordinary text.
+
+campaignEndDate — Date
+Reason: Stores the scheduled ending date of the campaign and allows date comparisons and calculations.
+
+campaignBudget — Decimal
+Reason: A campaign budget is a monetary value that may contain decimal places. Decimal is suitable for financial calculations because it provides precise decimal arithmetic.
+
+
+
+
+==================================================
+3. TARGET CUSTOMER VARIABLES
+==================================================
+
+targetCustomerGroup — String
+Reason: Stores the name or category of the intended audience, such as Students, Professionals, or Business Owners. These are text descriptions.
+
+targetAgeMin — Integer
+Reason: Stores the minimum age of the target audience as a whole number. Age is not normally recorded as a fraction in this project.
+
+targetAgeMax — Integer
+Reason: Stores the maximum age of the target audience as a whole number.
+
+targetLocation — String
+Reason: Stores a geographical location such as Nairobi, Mombasa, or Kisumu. Location names are text.
+
+targetInterest — String
+Reason: Stores interests or preferences such as Technology, Fashion, Sports, or Education. These are text values.
+
+targetAudienceSize — Integer
+Reason: Stores the estimated number of people in the target audience. People are counted in whole numbers, making Integer appropriate.
+
+
+
+
+==================================================
+4. BUDGET MANAGEMENT VARIABLES
+==================================================
+
+totalBudget — Decimal
+Reason: Represents the total money available for marketing. Decimal is suitable for financial values because it supports precise decimal arithmetic.
+
+allocatedBudget — Decimal
+Reason: Represents the amount of money assigned to marketing campaigns. Since it is a monetary value, Decimal is appropriate.
+
+remainingBudget — Decimal
+Reason: Represents the money remaining in the budget. It may contain decimal values, so Decimal is suitable for financial calculations.
+
+actualSpent — Decimal
+Reason: Represents the actual amount of money spent on campaigns. Financial values require accurate decimal calculations.
+
+budgetUtilization — Double
+Reason: Represents the proportion or percentage of the budget used. It may contain fractional values, making Double suitable for storing calculated rates.
+
+
+
+
+==================================================
+5. LEAD MANAGEMENT VARIABLES
+==================================================
+
+leadId — Integer
+Reason: A lead ID is a whole-number identifier used to distinguish one lead record from another.
+
+leadName — String
+Reason: A person's name is text, so String is appropriate for storing it.
+
+leadEmail — String
+Reason: Email addresses contain letters and special characters such as @ and dots, making String suitable.
+
+leadPhone — String
+Reason: A phone number is an identifier, not a mathematical value. It may contain a leading zero, a country code such as +254, or spaces. String preserves this information.
+
+leadSource — String
+Reason: Stores where the lead came from, such as Instagram, Facebook, a website, or email. These are text labels.
+
+leadStatus — String
+Reason: Stores the lead's current stage, such as New, Contacted, Qualified, or Converted. These are descriptive text values.
+
+leadScore — Integer
+Reason: Stores a whole-number score assigned to a lead. Integer is appropriate because our scoring system uses whole numbers.
+
+
+
+
+==================================================
+6. CAMPAIGN RESULTS VARIABLES
+==================================================
+
+impressions — Integer
+Reason: Impressions represent how many times a campaign was displayed. They are counted as whole numbers.
+
+clicks — Integer
+Reason: Clicks are counted as whole numbers, so Integer is appropriate.
+
+leadsGenerated — Integer
+Reason: The number of leads generated is a whole-number count.
+
+conversions — Integer
+Reason: Conversions are counted as whole numbers, making Integer suitable.
+
+revenueGenerated — Decimal
+Reason: Revenue is a monetary value and may contain decimal places. Decimal is appropriate for accurate financial calculations.
+
+conversionRate — Double
+Reason: A conversion rate may contain fractional values. Double is suitable for storing calculated rates.
+
+costPerLead — Decimal
+Reason: Cost per lead is a monetary value that may contain decimal places. Decimal is suitable for financial calculations.
+
+campaignIsActive — Boolean
+Reason: Indicates whether a campaign is active or inactive. Boolean stores only True or False.
